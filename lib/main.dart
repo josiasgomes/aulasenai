@@ -66,3 +66,7 @@ class _MyHomePageState extends State<MyHomePage> {
     );
   }
 }
+
+git remote add origin https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+
+git remove https://github.com/josiasgomes/aulasenai.git
